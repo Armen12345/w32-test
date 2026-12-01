@@ -1,5 +1,5 @@
 #include <windows.h>
 
-int main() {
+void __stdcall Start(void) {
     MessageBox(NULL, "Hello, world!", "Message Box", MB_OK);
 }

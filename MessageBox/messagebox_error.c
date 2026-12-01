@@ -1,5 +1,5 @@
 #include <windows.h>
 
-int main() {
+void __stdcall Start(void) {
     MessageBox(NULL, "Error test", NULL, MB_RETRYCANCEL | MB_ICONERROR);
 }
